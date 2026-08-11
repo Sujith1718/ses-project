@@ -320,9 +320,9 @@ class TestPromptTemplates:
         assert "USER STORY / REQUIREMENT:" in result
         assert "As a user I want to login" in result
         assert "Test Case:" in result
-        assert "Preconditions:" in result
-        assert "Steps:" in result
-        assert "Expected Result:" in result
+        assert "Preconditions" in result
+        assert "Test Steps" in result
+        assert "Expected Result" in result
 
     def test_format_qa_prompt_unchanged(self):
         """Original QA prompt should still work as before."""
